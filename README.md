@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**ThatFluffyWolf/ThatFluffyWolf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Informática para Internet · Aprendendo C# e desenvolvimento de jogos
 
-Here are some ideas to get you started:
+## 💻 Tecnologias e ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Programação:** C# (iniciante)
+- **Desenvolvimento de jogos:** Unity (iniciante)
+- **Criação 3D:** Blender — modelos e texturas
+
+---
+
+## 🙋 Sobre mim
+
+Estou aprendendo programação e explorando a criação de jogos na Unity. Também gosto de criar modelos e texturas no Blender.
+
+Este perfil reúne minha jornada de aprendizado e, conforme eu avançar, os trabalhos que quiser compartilhar.
+
+## 🎮 No momento
+
+- Estudando Informática para Internet
+- Aprendendo C# e desenvolvimento de jogos com Unity
+- Criando modelos e texturas no Blender
+- Fazendo parte da [WobbleWizStudio](https://github.com/WobbleWizStudio)
+
+## 🤝 Meu time
+
+Faço parte da [WobbleWizStudio](https://github.com/WobbleWizStudio), uma equipe que desenvolve jogos.
+
+---
+
+*Aprendendo, criando e dando vida a novas ideias — um projeto de cada vez.*
